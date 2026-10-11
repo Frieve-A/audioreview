@@ -11,7 +11,9 @@ vendor/
 # Development environments
 .claude/
 .codex/
+.agents/
 .qodo/
+/AGENTS.md
 .bashrc
 .zshrc
 .profile

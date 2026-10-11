@@ -52,3 +52,4 @@ exclude:
   - sessions
   - tools
   - lambda
+  - AGENTS.md
